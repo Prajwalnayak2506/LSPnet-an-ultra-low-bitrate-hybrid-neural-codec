@@ -2,7 +2,7 @@
 
 **EE679 Speech Processing — Course Project**  
 **Indian Institute of Technology Bombay, Department of Electrical Engineering**  
-
+**Author : Prajwal Nayak - prajwal.nayak.ee.iitb@gmail.com**
 ---
 
 ## What is LSPnet?
@@ -218,3 +218,4 @@ Our neural decoder (`src/`) is our own work and is released under the **MIT Lice
 
 - `codec2/` — LGPL 2.1 (David Rowe et al.). See `codec2/COPYING`.
 - `src/` — MIT License (this project's authors).
+
