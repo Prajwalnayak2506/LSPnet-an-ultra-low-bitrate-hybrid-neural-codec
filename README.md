@@ -2,7 +2,6 @@
 
 **EE679 Speech Processing — Course Project**  
 **Indian Institute of Technology Bombay, Department of Electrical Engineering**  
-**Team:** Prajwal Nayak, Aman Rishal C H, Sravan K Suresh, Yash Bhake
 
 ---
 
