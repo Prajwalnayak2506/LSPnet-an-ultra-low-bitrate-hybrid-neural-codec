@@ -2,7 +2,7 @@
 
 **EE679 Speech Processing — Course Project**  
 **Indian Institute of Technology Bombay, Department of Electrical Engineering**  
-**Author : Prajwal Nayak - prajwal.nayak.ee.iitb@gmail.com**
+**Author : Prajwal Nayak - prajwal.nayak.ee.iitb [at] gmail [dot] com**
 ---
 
 ## What is LSPnet?
