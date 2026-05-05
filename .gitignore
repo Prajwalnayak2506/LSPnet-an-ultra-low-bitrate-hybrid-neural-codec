@@ -1,0 +1,15 @@
+@"
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data shards (too large for GitHub)
+src/data/
+
+# Temp files
+src/local_temp/
+
+# Codec2 build output
+codec2/build/
+"@ | Out-File -FilePath .gitignore -Encoding utf8

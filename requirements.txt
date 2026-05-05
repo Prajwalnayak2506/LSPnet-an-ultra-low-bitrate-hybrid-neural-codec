@@ -1,0 +1,18 @@
+# Core deep learning
+torch>=2.1
+torchaudio>=2.1
+
+# Audio I/O and processing
+librosa>=0.10
+soundfile>=0.12
+scipy>=1.10
+
+# Numerical
+numpy>=1.24
+
+# Speech quality metrics
+pesq>=0.0.4          # PESQ-NB evaluation (pip install pesq)
+pystoi>=0.3.3        # STOI evaluation
+
+# Utilities
+tqdm>=4.65           # progress bars (used in some scripts)
